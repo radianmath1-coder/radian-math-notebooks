@@ -7,5 +7,6 @@ Python notebooks of the machine learning lessons on [Radian Math](https://radian
 - `language-models/`
 
 These files are made automatically from the lessons, so changes made here would be overwritten.
+- `data/`: the large picture files the notebooks load, with their sources and licenses
 
 Data used from others is credited in the notebook that uses it.
